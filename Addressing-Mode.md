@@ -17,3 +17,24 @@ It will only wrap around the least significant byte (**0x42** + **0xFF** = **0x4
 For example, `LDX $42,Y` loads the Y register from address **$0042** + **Y**.
 
 **Note**: Only *LDX* and *STX* instructions uses this mode.\ 
+
+# Relative
+todo
+
+# Absolute
+todo
+
+# Absolute,X
+todo
+
+# Absolute,Y
+todo
+
+# Indirect
+todo
+
+# Indexed Indirect
+todo
+
+# Indirect Indexed
+todo
