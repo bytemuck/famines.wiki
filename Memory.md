@@ -1,5 +1,5 @@
 # Zero Page
-**Location**: _0x000 .. 0x00FF_\
+**Location**: _0x0000 .. 0x00FF_\
 Note: cannot be relocated
 
 ***
