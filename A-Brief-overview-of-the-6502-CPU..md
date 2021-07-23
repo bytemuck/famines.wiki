@@ -25,7 +25,7 @@ It's a 8-bit index register, very similar to the X register.
 # Processor Status
 Instruction store there value within those last 7 bits.
 |Flag|Bit|Function|
-|:---|---|:---|
+|:---|:---:|:---|
 |Carry Flag|0|Set if the result of the last operation overflowed; it can also be set manually with 'Set Carry Flag' `SEC` and 'Clear Carry Flag' `CLC`.|\
 |Zero Flag|1|Set if the result of the last operation was zero.|
 |Interrupt Disable|2|Can be set manually with a 'Set Interrupt Disable' `SEI` and 'Clear Interrupt Disable' `CLI` instructions.<br>While it's set, the CPU won't respond to any interrupts.|
