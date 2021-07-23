@@ -26,10 +26,10 @@ It's a 8-bit index register, very similar to the X register.
 Instruction store there value within those last 7 bits.
 |Flag|Bit|Function|
 |:---|---|:---|
-|Carry Flag|0|Set if the result of the last operation overflowed; it can also be set manually with 'Set Carry Flag' `SEC` and 'Clear Carry Flag' `CLC`|\
-|Zero Flag|1|Set if the result of the last operation was zero|
+|Carry Flag|0|Set if the result of the last operation overflowed; it can also be set manually with 'Set Carry Flag' `SEC` and 'Clear Carry Flag' `CLC`.|\
+|Zero Flag|1|Set if the result of the last operation was zero.|
 |Interrupt Disable|2|Can be set manually with a 'Set Interrupt Disable' `SEI` and 'Clear Interrupt Disable' `CLI` instructions.<br>While it's set, the CPU won't respond to any interrupts.|
-||3||
-||4||
-||6||
-||7||
+|Decimal Mode|3|Can be set manually with a 'Set Decimal Flag' `SED` and 'Clear Decimal Flag' `CLD` instructions.<br>While it's set, the program while obey to the 'Binary Coded Decimal' arithmetic rules during addition and subtraction.|
+|Break Command|4|The break command bit is set when `BRK` instruction has been executed and an interrupt has been generated to process it.|
+|Overflow Flag|6|Set when the last instruction overflowed. For example: *64* + *64* = *-128*|
+|Negative Flag|7|Set when the result of the last operation has the 7th bit on.|
