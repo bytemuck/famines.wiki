@@ -1,7 +1,7 @@
 # ADC - Add with Carry
 |Addressing Mode|Code|Bytes|Cycles|
 |:---|:---:|:---:|:---:|
-|[Immediate](Addressing_Mode)|0x69|2|2|
+|[Immediate](Addressing%Mode)|0x69|2|2|
 |Zero Page|0x65|2|3|
 |Zero Page,X|0x75|2|4|
 |Absolute|0x6D|3|4|
