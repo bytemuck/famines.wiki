@@ -1,7 +1,28 @@
 # Zero Page
-* _**0x0000 .. 0x00FF**_ | Free (Zero Page)
-* _**0x0100 .. 0x01FF**_ | Used (Stack)
-* _**0xA000 .. 0xB000**_ | Free* (Video Memory)
-* _**0xFFFA .. 0xFFFB**_ | Free (Non-Maskable Interrupt Handler)
-* _**0xFFFC .. 0xFFFD**_ | Free* (Power Reset Location)
-* _**0xFFFE .. 0xFFFF**_ | Free (BRK/Interrupt Request Handler)
+**Location**: _0x000 .. 0x00FF_\
+Note: cannot be relocated\
+
+***
+# Stack
+**Location**: _0x0100 .. 0x01FF_\
+Note: cannot be relocated\
+
+***
+# Video Memory
+**Location**: _0xA000 .. 0xB000_\
+Note: can be relocated with `-vm hexaddr`; can also be disabled with `-vm no`\
+
+***
+# Non-Maskable Interrupt Handler
+**Location**: _0xFFFA .. 0xFFFB_\
+Note: cannot be relocated\
+
+***
+# Power Reset Location
+**Location**: _0xFFFC .. 0xFFFD_\
+Note: can be relocated with `-prl hexaddr`\
+
+***
+# BRK/Interrupt Request Handler
+**Location**: _0xFFFE .. 0xFFFF_\
+Note: cannot be relocated\
