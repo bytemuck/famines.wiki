@@ -9,4 +9,3 @@
 |Absolute,Y|0x79|3|4 (+1 if page crossed)|
 |(Indirect,X)|0x61|2|6|
 |(Indirect),Y|0x71|2|5 (+1 if page crossed)|
-
