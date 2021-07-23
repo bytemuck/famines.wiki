@@ -31,5 +31,5 @@ Instruction store there value within those last 7 bits.
 |Interrupt Disable|2|Can be set manually with a 'Set Interrupt Disable' `SEI` and 'Clear Interrupt Disable' `CLI` instructions.<br>While it's set, the CPU won't respond to any interrupts.|
 |Decimal Mode|3|Can be set manually with a 'Set Decimal Flag' `SED` and 'Clear Decimal Flag' `CLD` instructions.<br>While it's set, the program while obey to the 'Binary Coded Decimal' arithmetic rules during addition and subtraction.|
 |Break Command|4|The break command bit is set when `BRK` instruction has been executed and an interrupt has been generated to process it.|
-|Overflow Flag|6|Set when the last instruction overflowed. For example: *64* + *64* = *-128*|
+|Overflow Flag|6|Set when the last instruction overflowed. For example: **64** + **64** = **-128**|
 |Negative Flag|7|Set when the result of the last operation has the 7th bit on.|
